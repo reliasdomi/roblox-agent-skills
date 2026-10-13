@@ -1,0 +1,13 @@
+local Scheduler = dofile("skills/roblox-headless-tests/scripts/Scheduler.lua")
+local s, events = Scheduler.new(), {}
+s.spawn(function() events[#events + 1] = "first"; s.wait(2); events[#events + 1] = "last" end)
+s.spawn(function() s.wait(1); events[#events + 1] = "middle" end)
+s.run(1)
+assert(table.concat(events, ",") == "first,middle" and s.now == 1)
+s.run(2)
+assert(table.concat(events, ",") == "first,middle,last" and #s.jobs == 0)
+assert(not pcall(s.run, 1))
+local broken = Scheduler.new()
+broken.spawn(function() error("worker fault") end)
+assert(not pcall(broken.run, 1), "worker errors must fail the test")
+print("PASS: scheduler ordering, virtual waits, monotonic advance, worker failure")

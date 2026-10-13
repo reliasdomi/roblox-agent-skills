@@ -1,0 +1,24 @@
+Third-party notice retained for adapted workflow ideas.
+The upstream Apache license is in third-party-licenses/Apache-2.0.txt.
+The following upstream notice is retained verbatim; its reference to LICENSE
+refers to the upstream license, not this kit's MIT LICENSE.
+
+awesome-gamedev-agent-skills
+Copyright 2026 Abhishek Barali and the awesome-gamedev-agent-skills contributors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+All skills in this repository are original works. They were authored from primary
+documentation (engine and framework docs, language references, and platform
+specifications). Third-party sources and other skill collections were studied for
+general patterns only; no text or code was copied from them.
+
+Game engine, framework, and platform names referenced in this repository
+(including but not limited to Godot, Unity, Unreal Engine, Phaser, PixiJS,
+three.js, Babylon.js, Bevy, GameMaker, LÖVE, and MonoGame) are trademarks of
+their respective owners and are used for identification and descriptive purposes
+only. Their use does not imply any affiliation with or endorsement by those owners.
+
+Adaptation notice (2026-10-13): workflow, evidence and validation-order ideas
+were rewritten and narrowed for this kit. No upstream scripts or installers
+were executed or copied. Attribution and scope are recorded in ATTRIBUTION.md.
