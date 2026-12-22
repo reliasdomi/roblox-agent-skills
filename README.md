@@ -1,14 +1,41 @@
-# roblox-agent-skills
+<div align="center">
 
-A small, MIT-licensed kit of twelve Agent Skills for building Roblox games with
-AI agents. Maintained by **reliasdomi**. It packages techniques from an owned pipeline
-that builds and checks games without a human playtester, with explicit boundaries
-between local automation, live engine behavior and unverified results.
+# 🧱 roblox-agent-skills
 
-No game from that pipeline is claimed to be published, to have players or to earn
-money. These skills do not install software, update themselves or authorize external
-actions. Platform/research claims are dated to October 2026 and were not refreshed
-during offline assembly.
+**Twelve Agent Skills that teach AI coding agents to build Roblox games without losing saves, double-charging players or trusting the client.**
+
+![skills](https://img.shields.io/badge/skills-12-e11d48) ![Luau](https://img.shields.io/badge/Luau-tested%20with%20LuaJIT-2563eb?logo=lua&logoColor=white) [![MIT](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
+
+[Skills](#skills-and-evidence) · [Install](#manual-installation) · [Principles](#design-principles) · [Contribute](#validation-and-contribution)
+
+</div>
+
+## Start with the problem you have
+
+| Problem | Skill |
+|---|---|
+| Players lose progress, or two servers overwrite a save | [datastore-sessions](skills/roblox-datastore-sessions/SKILL.md) |
+| A purchase is granted twice, or never | [monetization](skills/roblox-monetization/SKILL.md) |
+| Exploiters spam your remotes | [remotes-security](skills/roblox-remotes-security/SKILL.md) |
+| You can only test by opening Studio | [headless-tests](skills/roblox-headless-tests/SKILL.md) |
+| You don't know if the economy is too slow or too fast | [economy-sim](skills/roblox-economy-sim/SKILL.md) |
+| The agent needs to drive Studio | [studio-mcp](skills/roblox-studio-mcp/SKILL.md) |
+
+Try one:
+
+```sh
+git clone https://github.com/reliasdomi/roblox-agent-skills && cd roblox-agent-skills
+mkdir -p ~/.claude/skills
+cp -R skills/roblox-datastore-sessions ~/.claude/skills/
+```
+
+## What is proven and what is not
+
+Every skill says what was actually checked, and the table below repeats it. The techniques
+come from a pipeline that builds and checks games without a human playtester. No game from
+it is claimed to be published, to have players or to earn money. Platform and research
+claims are dated to October 2026. The skills never install software, update themselves or
+authorize external actions.
 
 ## Skills and evidence
 
